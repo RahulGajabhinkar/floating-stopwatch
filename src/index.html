@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Stopwatch</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="window">
+    <header class="titlebar">
+      <div class="brand">◷ DAILY STOPWATCH</div>
+      <div class="window-actions">
+        <button id="minimize" class="icon-button">—</button>
+        <button id="close" class="icon-button close">×</button>
+      </div>
+    </header>
+
+    <section id="stopwatch-screen" class="screen">
+      <div class="date-label">
+        <span id="current-date"></span>
+        <span class="date-time-separator" aria-hidden="true">·</span>
+        <span id="current-time"></span>
+      </div>
+
+      <div id="display" class="display">
+        00:00:00<span>.00</span>
+      </div>
+
+      <div class="controls">
+        <button id="start" class="control primary">Start</button>
+        <button id="reset" class="control secondary">Reset</button>
+      </div>
+
+      <div id="status" class="status">READY TO TRACK</div>
+
+      <button id="history-button" class="history-button">
+        ◷ History
+      </button>
+    </section>
+
+    <section id="history-screen" class="screen hidden">
+      <div class="history-header">
+        <button id="back-button" class="back-button">← Back</button>
+        <span>DAILY HISTORY</span>
+      </div>
+      <div id="history-list" class="history-list"></div>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
